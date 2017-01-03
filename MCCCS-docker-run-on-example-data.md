@@ -54,9 +54,9 @@ This is one command-line call, if displayed on several lines, enter the command 
 
 ### Foreground/Background Separation example
 
-**[Operation time for this example is example is currently about 5 hours]**
+**[Operation time for this example is currently about 5 hours]**
 
-Within this example three data sets are processed. For a number of training Images the foreground has been annotated. Based on this training data a classifier is trained (using Weka) and predictions are calculated for the test data. 
+Within this example three data sets are processed. For a number of training images the foreground has been annotated. Based on this training data a classifier is trained (using Weka) and predictions are calculated for the test data. 
 
 Use the MCCCS docker bash shell (still open from previous section, or from step 4 of section 1) to perform the following operations. Once the script is running you may observe the progress and operation status using the commands explained in the next section of this page.
 
