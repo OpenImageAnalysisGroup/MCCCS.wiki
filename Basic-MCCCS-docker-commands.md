@@ -41,4 +41,4 @@ MCCCS (and IAP) are automatically compiled from the current GitHub sourcecode. T
 
 The 'start' folder containing the MCCCS startup scripts and JAR libraries will be copied to the current folder of your computer.
 
-The 'copysrc' container can't be used in the same way as explained in the other sections of this document, as it is initialized in step 2 in a different way and is not started upon creation. Command step 4 therefore removes this container after the desired files have been extracted in step 3.
+The 'copysrc' container can't be used in the same way as explained in the other sections of this document, as it is initialized in step 2 in a different way and is not started upon creation. After the desired files have been extracted in step 3. Command step 4 removes this Container accordingly.
