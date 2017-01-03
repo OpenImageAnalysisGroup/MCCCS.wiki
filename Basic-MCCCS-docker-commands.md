@@ -2,18 +2,20 @@
 
 `docker pull klukas/mcccs`
 
-### Create MCCCS Container (runnable instance)
+### Create and start MCCCS container (runnable instance)
 
 A docker container is an 'instance' of the docker image, which can be used for execution and data extraction.
 
-Use the following command to create an container (without starting it):
+Use the following command to create and start an container:
 
-`docker create --name mcccs klukas/mcccs`
+`docker run -it --name mcccs klukas/mcccs /bin/bash`
 
-### Start container
+You may exit the container by closing the bash console using the command `exit`.
+
+### Start and connect to existing container
 Use the following command to start the container and to connect to it via a bash terminal Interface:
 
-`docker run -it mcccs /bin/bash`
+`docker start -ai mcccs`
 
 You may exit the container by closing the bash console using the command `exit`.
 
