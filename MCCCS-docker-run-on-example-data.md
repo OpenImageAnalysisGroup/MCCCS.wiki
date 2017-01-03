@@ -28,7 +28,7 @@ Within the MCCCS docker bash shell (use step 4 from previous section to start th
 
 ### Hyper-spectral example analysis 1 (classification)
 
-**[this example is currently not working**
+**[this example is currently not working]**
 
 Within the MCCCS docker bash shell (still open from previous section, or from step 4 of section 1) perform the following operations.
 
@@ -49,6 +49,17 @@ Use the following docker command (from another Terminal or PowerShell window) to
 `docker cp mcccs:/start/example_data/hyper_example_2_clustering/stack_images/dc/classified.png .`
 
 This is one command-line call, if displayed on several lines, enter the command without line break.
+
+### Foreground/Background Separation example
+
+**[Operation time for this example is example is currently about 5 hours]**
+
+Within this example three data sets are processed. For a number of training Images the foreground has been annotated. Based on this training data a classifier is trained (using Weka) and predictions are calculated for the test data. 
+
+Use the MCCCS docker bash shell (still open from previous section, or from step 4 of section 1) to perform the following operations. Once the script is running you may observe the progress and operation status using the commands explained in the next section of this page.
+
+1. `cd /start/example_data/segmentation_example_1_classification/`
+2. `bash process_process_segmentation_example_1_classification.sh`
 
 ## Investigate current operation status of the running docker container
 
