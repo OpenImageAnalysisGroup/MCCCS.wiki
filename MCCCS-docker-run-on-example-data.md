@@ -26,12 +26,25 @@ Within the MCCCS docker bash shell (use step 4 from previous section to start th
 1. `cd start`
 2. `./prepare_datasets.sh`
 
-### Hyper-spectral example analysis (classification)
+### Hyper-spectral example analysis 1 (classification)
+
+**[this example is currently not working**
 
 Within the MCCCS docker bash shell (still open from previous section, or from step 4 of section 1) perform the following operations.
 
 1. `cd /start/example_data/hyper_example_1_classification/`
 2. `bash process_hyper_example_1_classification.sh`
+
+### Hyper-spectral example analysis 2 (clustering)
+
+Within the MCCCS docker bash shell (still open from previous section, or from step 4 of section 1) perform the following operations.
+
+1. `cd /start/example_data/hyper_example_2_clustering/`
+2. `bash process_hyper_example_2_clustering.sh`
+
+**The analysis script will finish after about 2 or 3 minutes. The result image file is 'classified.png'. Use the following docker command (from another Terminal or PowerShell window) to extract it to your operating systems file system:
+
+`docker cp mcccs:/start/example_data/hyper_example_2_clustering/classified.png .`
 
 ## Investigate current operation status of the running docker container
 
