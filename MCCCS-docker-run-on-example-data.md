@@ -42,7 +42,7 @@ Within the MCCCS docker bash shell (still open from previous section, or from st
 1. `cd /start/example_data/hyper_example_2_clustering/`
 2. `bash process_hyper_example_2_clustering.sh`
 
-**The analysis script will finish after about 2 or 3 minutes. The result image file is 'classified.png'. Use the following docker command (from another Terminal or PowerShell window) to extract it to your operating systems file system:
+**The analysis script will finish after about 2 or 3 minutes. The result image file is 'classified.png'. Use the following docker command (from another Terminal or PowerShell window) to extract it to your operating systems file system:**
 
 `docker cp mcccs:/start/example_data/hyper_example_2_clustering/classified.png .`
 
