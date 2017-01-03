@@ -7,15 +7,16 @@ To interact with the docker command line, start the `Terminal` application on Ma
 1. Download image
 
    `docker pull klukas/mcccs`
-2. Create container
+2. Create, start and exit container
 
-   `docker create --name mcccs klukas/mcccs /bin/bash`
+   `docker run -it --name mcccs klukas/mcccs /bin/bash`
+   `exit`
 3. Check list of Containers
 
    `docker ps -a`
-4. Start container and connect to bash shell
+4. Start and connect to existing stopped container
 
-   `docker run -it mcccs`
+   `docker start -ai mcccs`
 
 ## Download example data and libraries
 
