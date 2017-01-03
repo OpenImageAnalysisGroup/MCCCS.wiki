@@ -10,6 +10,7 @@ To interact with the docker command line, start the `Terminal` application on Ma
 2. Create, start and exit container
 
    `docker run -it --name mcccs klukas/mcccs /bin/bash`
+
    `exit`
 3. Check list of Containers
 
@@ -20,7 +21,7 @@ To interact with the docker command line, start the `Terminal` application on Ma
 
 ## Download example data and libraries
 
-Within the MCCCS docker bash shell execute the following commands.
+Within the MCCCS docker bash shell (use step 4 from previous section to start the shell) execute the following commands.
 
 1. `cd start`
 2. `./prepare_datasets.sh`
