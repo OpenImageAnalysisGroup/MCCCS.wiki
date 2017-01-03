@@ -73,3 +73,4 @@ You may investigate the running processes (e.g. operation status of the MCCCS sc
 
 ### Example session on Windows 10 (screenshot)
 
+![](https://github.com/OpenImageAnalysisGroup/MCCCS/raw/master/MCCCS/logo/MCCCS_docker_on_windows.png)
