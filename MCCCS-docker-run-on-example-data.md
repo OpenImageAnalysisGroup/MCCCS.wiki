@@ -70,3 +70,6 @@ You may investigate the running processes (e.g. operation status of the MCCCS sc
 
 ### Stop container
 `docker stop mcccs`
+
+### Example session on Windows 10 (screenshot)
+
