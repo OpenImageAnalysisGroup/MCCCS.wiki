@@ -26,11 +26,12 @@ Within the MCCCS docker bash shell (use step 4 from previous section to start th
 1. `cd start`
 2. `./prepare_datasets.sh`
 
-### Hyper-spectral example analysis (clustering)
+### Hyper-spectral example analysis (classification)
 
-Within the MCCCS docker bash shell perform the following operations.
+Within the MCCCS docker bash shell (still open from previous section, or from step 4 of section 1) perform the following operations.
 
-3. `cd /start/example_data/hyper`
+1. `cd /start/example_data/hyper_example_1_classification/`
+2. `bash process_hyper_example_1_classification.sh`
 
 ## Investigate current operation status of the running docker container
 
