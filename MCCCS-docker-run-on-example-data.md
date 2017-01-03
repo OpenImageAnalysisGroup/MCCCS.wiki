@@ -1,5 +1,7 @@
 # Using docker to perform the MCCCS example data analysis pipeline
 
+An introduction to the example use-cases can be found on the MCCCS website: http://openimageanalysisgroup.github.io/MCCCS/subsites/exp.html
+
 ## Download of the image and start of the docker container
 
 To interact with the docker command line, start the `Terminal` application on Mac or Linux, on Windows start the `Windows PowerShell`. Then type the following commands.
