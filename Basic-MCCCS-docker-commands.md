@@ -35,7 +35,10 @@ Within the bash terminal start `top`
 MCCCS (and IAP) are automatically compiled from the current GitHub sourcecode. The docker image may therefore be used to extract the current build (MCCCS JAR) files and MCCCS bash script files using the following command sequence:
 
 1. `docker pull klukas/mcccs`
-2. `docker create --name mcccs klukas/mcccs`
-3. `docker cp mcccs:/start .`
+2. `docker create --name copysrc klukas/mcccs`
+3. `docker cp copysrc:/start .`
+4. `docker rm copysrc`
 
 The 'start' folder containing the MCCCS startup scripts and JAR libraries will be copied to the current folder of your computer.
+
+The 'copysrc' container can't be used in the same way as explained in the other sections of this document, as it is started and initialized in a different way. Command step 4 therefore removes this container after the desired files have been extracted.
