@@ -23,7 +23,7 @@ You may investigate the running processes (e.g. operation status of the MCCCS sc
 
 `docker exec -it mcccs /bin/bash`
 
-(5) Within the bash terminal start `top`
+Within the bash terminal start `top`
 
 ### Stop container
 `docker stop mcccs`
