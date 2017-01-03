@@ -30,7 +30,7 @@ Within the bash terminal start `top`
 
 ### Extract MCCCS startup-scripts
 
-MCCCS (and IAP) are automatically compiled from the current GitHub sourcecode. The docker Image may therefore be used to extract the current build (MCCCS JAR) files and MCCCS bash script files using the following command sequence:
+MCCCS (and IAP) are automatically compiled from the current GitHub sourcecode. The docker image may therefore be used to extract the current build (MCCCS JAR) files and MCCCS bash script files using the following command sequence:
 
 1. `docker pull klukas/mcccs`
 2. `docker create --name mcccs klukas/mcccs`
