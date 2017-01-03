@@ -1,7 +1,10 @@
-Mac Bash:
+**Windows - Docker**
 
-split Kommando ist BSD-basiert, 
+Kompletter Lauf dauert 5h.
 
-GNU split kann mit 'brew install coreutils' installiert werden, split muss durch 'gsplit' Aufruf ersetzt werden
+**Mac Bash**
 
-Script läuft dann trotzdem noch nicht durch
+split Kommando ist BSD-basiert;
+GNU split kann mit 'brew install coreutils' installiert werden;
+Split muss durch 'gsplit' Aufruf ersetzt werden
+==> Script läuft dann trotzdem noch nicht durch
