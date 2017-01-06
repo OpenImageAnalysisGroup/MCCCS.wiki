@@ -16,7 +16,7 @@ In order to start the MCCCS container in a way to use a local directory for data
 
 `docker run -v .:/start/example_data -it --name mcccs klukas/mcccs /bin/bash`
 
-The '.' after the Parameter '-v' stands for the current directory, which would be mounted in the container as directory '/start/example_data'. If that directory already exists or contains data, that data will be hidden and not available. Instead the content of the current directory would be visible inside the container, instead.
+The '.' after the Parameter '-v' stands for the current directory, which would be mounted in the container as directory '/start/example_data'. If that directory already exists or contains data, that data will be hidden and not available. Instead, the content of the current directory would be visible inside the container.
 
 By using this Approach, you just need to modify command step 2 in the example walk-through (see [[MCCCS docker run on example data]]), to use the local file storage.
 
