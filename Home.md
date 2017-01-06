@@ -12,7 +12,7 @@ MCCCS is automatically compiled from the GitHub sourcecode and compiled into a D
 
 ## MCCCS docker walk-through
 
-[[MCCCS docker run on example data]]
+[[MCCCS docker - run on example data]]
 
 ## MCCCS docker, working on local file system
 
