@@ -16,4 +16,4 @@ MCCCS is automatically compiled from the GitHub sourcecode and compiled into a D
 
 ## MCCCS docker, working on local file system
 
-[[MCCCS docker store data in local file system]]
+[[MCCCS docker - store data in local file system]]
