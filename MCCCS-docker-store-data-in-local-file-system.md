@@ -20,5 +20,8 @@ The '.' after the Parameter '-v' stands for the current directory, which would b
 
 By using this Approach, you just need to modify command step 2 in the example walk-through (see [[MCCCS docker run on example data]]), to use the local file storage.
 
+### Adjust docker share settings if desired local folder is not accessible to docker (Windows)
+If you get an error message like 'Error response from daemon: F: drive is not shared. Please share it in Docker for Windows Settings.', you need to open the docker control panel from notification area icon list. Select 'Shared Drives' and allow access to the desired drive.
+
 ### Read-only containers
 You may add the paramter '--rm' to the run call above, to automatically remove the container once it is stopped. This helps and indicates, that the container is working in quasi read-only mode, result files and modifications are limited to the local mounted directory. This helps and becomes important, when multiple containers are used to process a larger number of data files in parallel. 
