@@ -30,12 +30,18 @@ Within the MCCCS docker bash shell (use step 4 from previous section to start th
 
 ### Hyper-spectral example analysis 1 (classification)
 
-**[this example is currently not working]**
-
 Within the MCCCS docker bash shell (still open from previous section, or from step 4 of section 1) perform the following operations.
 
 1. `cd /start/example_data/hyper_example_1_classification/`
 2. `bash process_hyper_example_1_classification.sh`
+
+**The analysis script will finish after about 10 minutes. The result image file is './stack_images/dc/classified.png'. Numeric analysis results are saved as './stack_images/dc/all_results.csv' **
+
+Use the following docker commands (from another Terminal or PowerShell window) to extract it to your operating systems file system:
+
+`docker cp mcccs:/start/example_data/hyper_example_1_classification/stack_images/dc/classified.png .`
+
+`docker cp mcccs:/start/example_data/hyper_example_1_classification/stack_images/all_results.csv .`
 
 ### Hyper-spectral example analysis 2 (clustering)
 
