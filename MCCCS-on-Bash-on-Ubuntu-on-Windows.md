@@ -12,7 +12,7 @@ You may either download the current MCCCS build from the GitHub release pages, o
 8. docker cp copysrc:/start .
 9. docker rm copysrc
 
-# Activate / intstall Bash on Ubuntu on Windows
+# Activate / install Bash on Ubuntu on Windows
 
 1. Enable developer mode
 2. Use start menu to search for "windows features"
