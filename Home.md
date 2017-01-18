@@ -2,7 +2,11 @@ Welcome to the MCCCS wiki!
 
 MCCCS is currently being finalized and tested.
 
-[[Current Bugs]]
+## Windows 10 Ubuntu on Windows
+
+Windows 10 Professional contains an optional feature to run Linux commands directly in the Windows environment. This is an alternative to the Cygwin environment, which uses recompiled programs which therefore run with full native speed. The Ubuntu on Windows enviroment from Windows 10 allows running native Linux executables, which are not recompiled for Windows. Kernal calls are translated to Windows kernel calls. The performance is therefore also very high. Docker on Windows uses internally VirtualBox, to run a simulated Linux environment. The performance of Docker on Windows and Mac is therefore not as good as under Linux, where calls are directly routed to the running Linux kernel.
+
+If you would like to use the Ubuntu on Windows enviroment, please check this howto: [[MCCCS on Bash on Ubuntu on Windows]]
 
 ## Docker Integration
 
