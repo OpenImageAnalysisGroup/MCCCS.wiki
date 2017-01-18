@@ -47,3 +47,4 @@ For example for dataset 1:
 
 # Example-run screenshots
 
+![](https://github.com/OpenImageAnalysisGroup/MCCCS/raw/master/MCCCS/logo/MCCCS_on_Bash_on_Ubuntu_on_Windows.png)
