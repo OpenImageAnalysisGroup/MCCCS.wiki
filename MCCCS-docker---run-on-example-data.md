@@ -14,6 +14,11 @@ To interact with the docker command line, start the `Terminal` application on Ma
    `docker run -it --name mcccs klukas/mcccs /bin/bash`
 
    `exit`
+
+   If you are working behind a **proxy** use the following options, also additionally **dns** server specifications are possible:
+
+    `docker run -e "http(s)_proxy=http://xyz.xyz.xyz:1234" --dns www.xxx.yyy.zzz -it --name mcccs klukas/mcccs /bin/bash`
+
 3. Check list of Containers
 
    `docker ps -a`
