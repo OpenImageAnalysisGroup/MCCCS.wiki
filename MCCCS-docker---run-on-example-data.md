@@ -15,7 +15,7 @@ To interact with the docker command line, start the `Terminal` application on Ma
 
    `exit`
 
-   If you are working behind a **proxy** use the following options (additionally **dns** server specifications are possible):
+   If you are working behind a **proxy** use the following options (additionally **dns** server specifications are possible) to start the docker container:
 
     `docker run -e "http_proxy=http://xyz.xyz.xyz:1234" -e "https_proxy=http://xyz.xyz.xyz:1234" --dns www.xxx.yyy.zzz -it --name mcccs klukas/mcccs /bin/bash`
 
